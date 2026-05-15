@@ -8,8 +8,8 @@ function Navbar() {
                     <Link to='/home' className="text-2xl font-bold">Blog Pessoal</Link>
 
                     <div className="flex gap-4">
-                        Produtos
-                        <Link to='/cadastro' className="hover:underline">Novo Produto</Link>
+                        <Link to='/categoria' className='hover:underline'>Categorias</Link>
+                        <Link to='/cadastrarcategoria' className="hover:underline">Cadastrar Categoria</Link>
                     </div>
                 </div>
             </div>
