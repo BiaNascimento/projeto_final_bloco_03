@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Home() {
   return (
     <>
@@ -5,9 +7,12 @@ function Home() {
         <div className="container grid grid-cols-2 text-white">
           <div className="flex flex-col gap-4 items-center justify-center py-4">
             <h2 className="text-5xl font-bold">Ecommerce de farmácia</h2>
-            <p className="text-xl">Compre remédios aqui</p>
+            <p className="text-xl">Compre e venda remédios aqui</p>
 
             <div className="flex justify-around gap-4">
+              <div>
+               <Link to='/cadastro' className="border rounded px-4 py-2 hover:bg-white hover:text-indigo-800">Novo Produto</Link>
+              </div>
               </div>
               </div>
 
